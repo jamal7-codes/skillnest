@@ -113,7 +113,28 @@ docker exec -i skillnest-db mysql -u root -proot --default-character-set=utf8mb4
 ```
 
 **Note:** The `-t` option displays query results in a table format.
- 
+
+
+### CREATE TABLE
+Définition : CREATE TABLE crée une nouvelle table. À l'intérieur des parenthèses, on définit les colonnes, leurs types de
+données et leurs contraintes.
+CREATE TABLE categories (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ nom VARCHAR(100) NOT NULL UNIQUE,
+ description TEXT,
+ created_at DATE DEFAULT (CURRENT_DATE)
+);
+Explication des éléments :
+• INT :  stocke un nombre entier, par exemple 1, 2 ou 3.
+• VARCHAR(100) : stocke un texte de 100 caractères maximum.
+• TEXT : stocke un texte long.
+• DATE : stocke une date au format AAAA-MM-JJ.
+• AUTO_INCREMENT : génère automatiquement un nouvel identifiant.
+• PRIMARY KEY : définit la clé primaire, qui identifie chaque ligne de manière unique.
+• NOT NULL : rend la valeur obligatoire.
+• UNIQUE : interdit les doublons dans la colonne.
+• DEFAULT : définit une valeur utilisée automatiquement si aucune valeur n'est fournie.• CURRENT_DATE : renvoie la date du jour au moment de l'insertion.
+
 ### 7. SQL Commands I Practiced
 
 During this project i practiced:
