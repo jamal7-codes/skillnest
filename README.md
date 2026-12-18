@@ -125,15 +125,15 @@ CREATE TABLE categories (
  created_at DATE DEFAULT (CURRENT_DATE)
 );
 Explication des éléments :
-• INT :  stocke un nombre entier, par exemple 1, 2 ou 3.
-• VARCHAR(100) : stocke un texte de 100 caractères maximum.
-• TEXT : stocke un texte long.
-• DATE : stocke une date au format AAAA-MM-JJ.
-• AUTO_INCREMENT : génère automatiquement un nouvel identifiant.
-• PRIMARY KEY : définit la clé primaire, qui identifie chaque ligne de manière unique.
-• NOT NULL : rend la valeur obligatoire.
-• UNIQUE : interdit les doublons dans la colonne.
-• DEFAULT : définit une valeur utilisée automatiquement si aucune valeur n'est fournie.• CURRENT_DATE : renvoie la date du jour au moment de l'insertion.
+- • INT : — stocke un nombre entier, par exemple 1, 2 ou 3.
+- • VARCHAR(100) : — stocke un texte de 100 caractères maximum.
+- • TEXT : — stocke un texte long.
+- • DATE : —  stocke une date au format AAAA-MM-JJ.
+- • AUTO_INCREMENT : — génère automatiquement un nouvel identifiant.
+- • PRIMARY KEY : — définit la clé primaire, qui identifie chaque ligne de manière unique.
+- • NOT NULL :— rend la valeur obligatoire.
+- • UNIQUE : — interdit les doublons dans la colonne.
+- • DEFAULT :  —définit une valeur utilisée automatiquement si aucune valeur n'est fournie.• CURRENT_DATE : renvoie la date du jour au moment de l'insertion.
 
 ### 7. SQL Commands I Practiced
 
